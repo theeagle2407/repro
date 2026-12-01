@@ -1,0 +1,26 @@
+{
+  "name": "repro",
+  "version": "0.11.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "test:crypto": "node --test tests/crypto.integration.mjs",
+    "export:recovery": "node scripts/export-recovery.mjs",
+    "test:incident": "node scripts/test-incident.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@qorechain/qoreseal": "0.1.0",
+    "@qorechain/qoresign": "0.1.0",
+    "@scure/bip39": "2.4.0",
+    "cosmjs-types": "0.11.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

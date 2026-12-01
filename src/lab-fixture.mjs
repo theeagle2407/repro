@@ -1,0 +1,6 @@
+import { minimizeHar } from './report.mjs';
+import { validateReport } from './package.mjs';
+export const LAB_MARKERS = ['REPRO_LAB_TOKEN_42', 'REPRO_LAB_COOKIE_42', 'REPRO_LAB_QUERY_42', 'REPRO_LAB_BODY_42', 'REPRO_LAB_RESPONSE_42', 'private-lab.example.invalid'];
+export function labFixture() { const [token, cookie, query, body, response, host] = LAB_MARKERS; return { log: { entries: [{ request: { url: `https://${host}/rpc?session=${query}`, method: 'POST', headers: [{ name: 'Authorization', value: token }], cookies: [{ name: 'session', value: cookie }], postData: { text: body } }, response: { status: 502, content: { text: response } }, time: 1680, timings: { wait: 1400 }, startedDateTime: '2026-01-01T00:00:00Z' }, { request: { url: `https://${host}/rpc`, method: 'POST' }, response: { status: 200 }, time: 200, timings: { wait: 100 } }] } }; }
+export function checkMinimization() { const report = validateReport(minimizeHar(labFixture())); const serialized = JSON.stringify(report); const expected = [{ request: 1, route: 1, method: 'POST', status: 502, durationMs: 1680, waitMs: 1400 }, { request: 2, route: 1, method: 'POST', status: 200, durationMs: 200, waitMs: 100 }]; if (LAB_MARKERS.some(x => serialized.includes(x)) || JSON.stringify(report.requests) !== JSON.stringify(expected))
+    throw Error('Unexpected minimized output'); return report; }

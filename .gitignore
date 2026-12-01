@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env*
+*.recovery.json
+*.repro
+*.har
+.DS_Store
+
+# Local identity backups and diagnostic artifacts must never be published.
+*.identity.json
+*.repro-request
+*.pem
+*.key
+*.zip
