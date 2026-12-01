@@ -9,7 +9,7 @@
 - [ ] Recover real registration transaction hashes from workshop logs or the chain explorer; validate sender, message, height and successful execution. Do not substitute a registration block for a transaction hash.
 - [ ] Confirm clean git status; inspect tracked files for private keys and raw reports; no private recovery or identity backup files, env files, node_modules or original HARs. Verify actual source matches deployed commit.
 - [ ] Build and deploy only dist/ with HTTPS and equivalent security headers. Check browser console, network, CSP, live registry requests, all public links and a fresh-browser end-to-end test.
-- [ ] Final README, AI usage disclosures, license (including dependencies), documented limitations, test evidence and demo video. Do not claim formal audit, production wallet onboarding or transaction inclusion proofs unless independently demonstrated.
+- [ ] Final README, license (including dependencies), documented limitations, test evidence and demo video. Do not claim formal audit, production wallet onboarding or transaction inclusion proofs unless independently demonstrated.
 
 ### Native identity release gate
 

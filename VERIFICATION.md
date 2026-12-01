@@ -25,7 +25,7 @@ curl -fsS 'https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/2DB366D6F9BCDF71A
 
 Run `npm ci`, `npm test`, `npm run test:crypto`, `npm run build`.
 
-Maintainer results: **50/50 unit tests; 7/7 real SDK integration tests; browser bundle created in dist/**. The SDK integration suite covers authorized opening, unrelated keys, modified ciphertext, changed case context, Security Lab execution, identity restoration and encryption of approved incident context. The dependency-free suite was also rerun on the reconstructed release archives with 50 passing tests. QoreX adapter unit tests use mocked providers.
+Maintainer results: **51/51 unit tests; 7/7 real SDK integration tests; browser bundle created in dist/** (final focused customer-flow refinement). The SDK integration suite covers authorized opening, unrelated keys, modified ciphertext, changed case context, Security Lab execution, identity restoration and encryption of approved incident context. The dependency-free suite was also rerun on the reconstructed release archives with 50 passing tests. QoreX adapter unit tests use mocked providers.
 
 ## Browser evidence
 

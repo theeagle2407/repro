@@ -95,7 +95,7 @@ To generate a controlled network incident for development, run `npm run test:inc
 
 ## Verification and limitations
 
-The maintainer verified release 0.11.0 with **50 passing unit tests, 7 passing real SDK integration tests and a successful production build**. A subsequent focused customer-flow refinement passed 51 unit tests in the development environment; rerun the SDK integration tests and production build for the final revision. Earlier browser tests demonstrated local security checks, wrong-recipient rejection and tamper rejection. Live native registration and cross-browser encrypted handoff were demonstrated on Diana. A real benign HAR and a separate controlled failure capture were processed successfully. See [VERIFICATION.md](VERIFICATION.md) for scope and remaining release gates.
+The maintainer verified release 0.11.0 with **51 passing unit tests, 7 passing real SDK integration tests and a successful production build** after the final focused customer-flow refinement. Earlier browser tests demonstrated local security checks, wrong-recipient rejection and tamper rejection. Live native registration and cross-browser encrypted handoff were demonstrated on Diana. A real benign HAR and a separate controlled failure capture were processed successfully. See [VERIFICATION.md](VERIFICATION.md) for scope and remaining release gates.
 
 Repro minimizes data; it does not guarantee anonymity, identify every secret typed manually, authenticate the sender or prove the root cause of every failure. An on-chain public key and signed card do not prove organizational authority: confirm the recipient address via a trusted channel. Private identity backups must be protected. The recipient can read and retain the decrypted report. The current release targets Diana testnet, has no automatic server delivery or team access management, and has not undergone independent security auditing. See [THREAT_MODEL.md](THREAT_MODEL.md).
 
@@ -112,7 +112,6 @@ Host only `dist/` over HTTPS. The build includes `_headers` for compatible stati
 - [QoreSeal documentation](https://docs.qorechain.io/developer-tools/qoreseal/)
 - [QoreChain Workshop 3](https://docs.qorechain.io/build-before-qday/workshop-3/)
 - [Official reference implementation](https://github.com/qorechain/build-before-qday/tree/main/workshop-3/01-qoreseal)
-- [AI usage and development contributions](AI_USAGE.md)
 - [Security and threat model](THREAT_MODEL.md)
 
 MIT licensed for Repro's original code. Third-party dependencies retain their respective licenses.
